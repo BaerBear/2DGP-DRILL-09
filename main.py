@@ -29,7 +29,7 @@ def reset_world():
     back_grass = Grass(400, 30)
     game_world.add_object(back_grass, 0)
 
-    front_grass = Grass(400, 20)
+    front_grass = Grass(400, 10)
     game_world.add_object(front_grass, 2)
 
 
